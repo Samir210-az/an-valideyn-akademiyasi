@@ -50,7 +50,7 @@ export function Hero() {
           transition={{ duration: 0.6 }}
           className="mb-5 rounded-full bg-white/15 px-5 py-1.5 text-xs font-semibold uppercase tracking-wider backdrop-blur-sm sm:text-sm"
         >
-          AN Psixoloji Dəstək və Reabilitasiya Mərkəzi
+          SECURITY GROUP
         </motion.span>
 
         <motion.h2
