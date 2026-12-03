@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     "davranış çətinlikləri uşaq",
     "valideyn təlim platforması Azərbaycan",
     "onlayn psixoloji təlim Bakı",
-    "AN Psixoloji Mərkəz",
+    "SECURITY GROUP",
     "Daun sindromu",
     "əqli geriləmə",
     "diqqət çatışmazlığı",
@@ -67,7 +67,7 @@ export const metadata: Metadata = {
     "ребенок не говорит в 2 года",
     "куда обратиться с синдромом Дауна",
   ],
-  authors: [{ name: "AN Psixoloji Dəstək və Reabilitasiya Mərkəzi" }],
+  authors: [{ name: "SECURITY GROUP" }],
   manifest: "/manifest.json",
   openGraph: {
     type: "website",
